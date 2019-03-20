@@ -1,7 +1,7 @@
 # Welcome to the AjudaparaElnoobHacker wiki!
 
 
-Hola a todos de Argentina, los voy a enseñar las mejores heramientas para el HACKING etico, recuenden amigitos que no hagan cosas malas con mis herramients.
+Hola a todos desde Argentina, les voy a enseñar las mejores heramientas para el HACKING etico, recuenden amigitos que no hagan cosas malas con mis herramients.
 
 ###BUENO VAMOS A EMPEZAR.
 
